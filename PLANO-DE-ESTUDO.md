@@ -102,7 +102,7 @@ A partir da **semana 5**: um bloco diário de candidaturas (Gupy, Sólides, Link
 ## Registro de progresso
 | Semana | Início | Fim | Entrega OK | Observações |
 |---|---|---|---|---|
-| 1 | 2026-12-17 | | | |
+| 1 | 2026-12-17 | | | Dia 1 concluído: Git/GitHub, tutoriais 1–3, Ex01 aprovado |
 | 2 | | | | |
 | 3 | | | | |
 | 4 | | | | |
