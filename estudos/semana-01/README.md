@@ -21,7 +21,7 @@ Exercícios: você escreve, o Claude revisa. Peça "revisa meu exercício X" ao 
 **Dia 1: Ferramentas e base**
 - Instalar o C# Dev Kit no VS Code (ou abrir no VS 2026); `dotnet --info`
 - Git: `git init` na pasta `net-moderno`, primeiro commit, criar o repositório no GitHub
-- Ler o [Tour do C#](https://learn.microsoft.com/dotnet/csharp/tour-of-csharp/overview)
+- Ler o [Tour do C#](https://learn.microsoft.com/dotnet/csharp/tour-of-csharp/overview): **só esta página de visão geral** (20 a 30 min), não a trilha inteira. Não siga os links do meio do texto: LINQ, pattern matching e `async/await` vêm nos próximos dias. Pule as dicas para Java/JS/Python e os tutoriais para iniciantes. Opcional: [O que dá para criar com C#](https://learn.microsoft.com/dotnet/csharp/tour-of-csharp/what-you-can-build) (5 min)
 - Exercício 1: app console que lê uma lista de produtos (nome, preço, estoque) e imprime os que estão com estoque baixo
 
 **Dia 2: Generics, coleções e LINQ**
