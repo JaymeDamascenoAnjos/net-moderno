@@ -21,7 +21,8 @@ Exercícios: você escreve, o Claude revisa. Peça "revisa meu exercício X" ao 
 **Dia 1: Ferramentas e base**
 - Instalar o C# Dev Kit no VS Code (ou abrir no VS 2026); `dotnet --info`
 - Git: `git init` na pasta `net-moderno`, primeiro commit, criar o repositório no GitHub
-- Ler o [Tour do C#](https://learn.microsoft.com/dotnet/csharp/tour-of-csharp/overview): **só esta página de visão geral** (20 a 30 min), não a trilha inteira. Não siga os links do meio do texto: LINQ, pattern matching e `async/await` vêm nos próximos dias. Pule as dicas para Java/JS/Python e os tutoriais para iniciantes. Opcional: [O que dá para criar com C#](https://learn.microsoft.com/dotnet/csharp/tour-of-csharp/what-you-can-build) (5 min)
+- Ler o [Tour do C#](https://learn.microsoft.com/dotnet/csharp/tour-of-csharp/overview): **só esta página de visão geral** (20 a 30 min). Ela dá o mapa da linguagem, mas **não ensina a sintaxe**. Não siga os links do meio do texto; pule as dicas para Java/JS/Python
+- Fazer os [tutoriais de introdução ao C#](https://learn.microsoft.com/dotnet/csharp/tour-of-csharp/tutorials/) **1 a 5, em ordem**: Hello world, Numbers, Tuples and types, Branches and loops, List collection. São eles que ensinam a sintaxe usada no Exercício 1. O 6 (Pattern matching) fica para o Dia 3. Rodar localmente como file-based app: um `.cs` por lição em `estudos/semana-01/tutoriais/` e `dotnet run arquivo.cs`
 - Exercício 1: app console que lê uma lista de produtos (nome, preço, estoque) e imprime os que estão com estoque baixo
 
 **Dia 2: Generics, coleções e LINQ**
