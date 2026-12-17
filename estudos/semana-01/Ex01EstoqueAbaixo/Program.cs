@@ -1,5 +1,5 @@
 ﻿
-const int iLimiteEstoque = 10;
+const int LimiteEstoque = 10;
 
 List<Produto> produtos =
 [
@@ -11,11 +11,11 @@ List<Produto> produtos =
 
 produtos.Add(new Produto("Lapiseira", 7.62m, 22));
 
-foreach (var prod in produtos)
+foreach (var produto in produtos)
 {
-    if (prod.Estoque < iLimiteEstoque)
+    if (produto.Estoque < LimiteEstoque)
     {
-        Console.WriteLine($"O estoque do produto {prod.Nome} de preço {prod.Preco:C} está abaixo do limite mínimo de {iLimiteEstoque} itens.");
+        Console.WriteLine($"O estoque do produto {produto.Nome} de preço {produto.Preco:C} está abaixo do limite mínimo de {LimiteEstoque} itens.");
     }
     
 }
