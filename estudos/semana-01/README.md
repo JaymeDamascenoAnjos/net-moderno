@@ -26,6 +26,15 @@ Exercícios: você escreve, o Claude revisa. Peça "revisa meu exercício X" ao 
 - Exercício 1: app console que lê uma lista de produtos (nome, preço, estoque) e imprime os que estão com estoque baixo
 
 **Dia 2: Generics, coleções e LINQ**
+
+*Antes dos exercícios: sintaxe na prática (digitar e rodar, não só ler)*
+1. [Tutorial: consultas com LINQ](https://learn.microsoft.com/dotnet/csharp/linq/get-started/walkthrough-writing-queries-linq): digitar em `tutoriais/linq.cs` como arquivo solto (`dotnet linq.cs`); as classes `Student` etc. vão **no fim** do arquivo. O tutorial manda criar projeto; não precisa
+2. [LINQ: sintaxe de método x sintaxe de query](https://learn.microsoft.com/dotnet/csharp/fundamentals/statements/linq): leitura curta; o Exercício 2 pede as duas formas
+3. [Generics](https://learn.microsoft.com/dotnet/csharp/fundamentals/types/generics) e [Generics no .NET](https://learn.microsoft.com/dotnet/standard/generics/) (esta mostra C# e **VB lado a lado**: `List(Of T)` ↔ `List<T>`)
+4. [Interfaces](https://learn.microsoft.com/dotnet/csharp/fundamentals/types/interfaces): até "Implement an interface"; é o que o `IEntidade` do Exercício 3 exige
+- Lambda (`p => p.Estoque < 10`) aparece no LINQ hoje e é estudada a fundo no Dia 3. Por ora: é uma função anônima de uma linha, "dado `p`, devolva isto"
+
+*Exercícios*
 - Exercício 2: dada uma `List<Pedido>`, use LINQ para total por cliente, top 3 produtos e pedidos do mês. Faça cada consulta nas duas sintaxes (método e query)
 - Exercício 3: escreva um `Repositorio<T>` genérico em memória com `where T : IEntidade`
 
